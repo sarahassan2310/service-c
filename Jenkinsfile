@@ -2,7 +2,7 @@
 
 pipelineTemplate(
     repo: 'https://github.com/username/service-c.git',
-    imageName: 'sarahassan11/service-c',
+    imageName: 'service-c',
     imageTag: 'v1',
     port: '8083'
 )
